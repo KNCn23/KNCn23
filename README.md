@@ -3,12 +3,13 @@
 <a href="https://kncn23.github.io">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner.svg" alt="Ata Kaan Can Olcay — Embedded Systems & Edge-AI Software" width="100%">
+    <img src="assets/banner.svg" alt="Ata Kaan Can Olcay — Freelance web developer with an embedded-software background" width="100%">
   </picture>
 </a>
 
-**Final-year Computer Engineering student @ Başkent University ('27)** — building things in
-edge AI optimization, embedded software and systems programming, primarily in **C, C++ and Python**.
+**Freelance web developer** — I build fast, multilingual websites and booking systems for businesses;
+[**maxytrip.com**](https://maxytrip.com) is live. My background is embedded software (C and C++, close to the hardware),
+and I study Computer Engineering at Başkent University (graduating January 2027).
 
 [![Portfolio](https://img.shields.io/badge/portfolio-kncn23.github.io-c24c1b?style=flat-square&labelColor=14161a)](https://kncn23.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ata--kaan--can--olcay-6b6459?style=flat-square&labelColor=14161a)](https://www.linkedin.com/in/ata-kaan-can-olcay-0154a2208/)
@@ -20,6 +21,9 @@ edge AI optimization, embedded software and systems programming, primarily in **
 ---
 
 ## § 01 — Featured projects
+
+**[MaxyTrip](https://maxytrip.com)** · [live ↗](https://maxytrip.com) · *in production, built with [Görkem Varna](https://github.com/MrHypno)*<br>
+<sub>Tour, activity and car-rental platform built from scratch and shipped — four languages (TR, EN, DE, PL), multi-tour cart, coupon and pricing-rule engine, QR-coded PDF e-tickets, role-based admin panel and CRM. 553 unit + 97 Playwright tests, Supabase and Cloudflare Workers, offline-capable PWA. Private repository</sub>
 
 **[mini-db](https://github.com/KNCn23/mini-db)** · [live ↗](https://kncn23.github.io/mini-db/)<br>
 <sub>A SQL database from scratch in C — disk-backed B+tree, transactions and a write-ahead log with crash recovery. Tested against SQLite and on a simulated disk that loses power. The live demo runs it in your browser and draws the tree</sub>
@@ -37,6 +41,11 @@ edge AI optimization, embedded software and systems programming, primarily in **
 
 <div align="center">
 
+![TypeScript](https://img.shields.io/badge/TypeScript-14161a?style=flat-square&logo=typescript&logoColor=c24c1b)
+![Supabase](https://img.shields.io/badge/Supabase-14161a?style=flat-square&logo=supabase&logoColor=c24c1b)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-14161a?style=flat-square&logo=cloudflareworkers&logoColor=c24c1b)
+![Next.js](https://img.shields.io/badge/Next.js-14161a?style=flat-square&logo=nextdotjs&logoColor=c24c1b)
+![PWA](https://img.shields.io/badge/PWA-14161a?style=flat-square&logo=pwa&logoColor=c24c1b)
 ![C](https://img.shields.io/badge/C-14161a?style=flat-square&logo=c&logoColor=c24c1b)
 ![C++](https://img.shields.io/badge/C%2B%2B-14161a?style=flat-square&logo=cplusplus&logoColor=c24c1b)
 ![Python](https://img.shields.io/badge/Python-14161a?style=flat-square&logo=python&logoColor=c24c1b)
@@ -50,24 +59,29 @@ edge AI optimization, embedded software and systems programming, primarily in **
 
 ## § 03 — Experience
 
-**BİTES — Defence & Aerospace Technologies** · Intern · Jan – Feb 2025 · Ankara<br>
-<sub>Researched and developed optimization techniques for edge AI within classical CNN algorithms. Focused on performance and efficiency improvements for edge-level inference in defense and aerospace applications.</sub>
+**Freelance** · Web Developer · Jul 2026 – present · Ankara<br>
+<sub>Building websites and web applications for businesses. Built and shipped [maxytrip.com](https://maxytrip.com) from scratch with Görkem Varna: four languages, multi-tour cart, coupon and pricing-rule engine, QR-coded PDF e-tickets, role-based admin panel and CRM; 553 unit and 97 Playwright end-to-end tests; Supabase and Cloudflare Workers, offline-capable PWA.</sub>
 
-**Meteksan Savunma** · Intern · Aug 2024 · Ankara<br>
-<sub>Embedded software development in C, C++, and Python within a defense technology environment. Worked on software integration and deployment in embedded systems.</sub>
+**BİTES — Defence & Aerospace Technologies** · AI / Software Engineering Intern · Jan – Feb 2025 · Ankara<br>
+<sub>Researched and evaluated optimization techniques to make classical CNN models run efficiently on resource-constrained edge devices. Weighed accuracy, latency and memory trade-offs to identify practical edge deployment strategies, and presented the findings as technical input to defense AI projects.</sub>
 
-**Kodfu** · Intern · Jul – Aug 2023 · Ankara<br>
-<sub>Software development with a focus on code quality, optimization, and team collaboration. Participated in code reviews and project delivery.</sub>
+**Meteksan Savunma** · Embedded Software Engineering Intern · Aug 2024 · Ankara<br>
+<sub>Developed and tested embedded software components in C, C++ and Python. Debugged and profiled embedded modules alongside engineers to improve reliability and performance, and worked on software integration and deployment on embedded systems.</sub>
 
-**Nomatto** · Intern · Jul – Aug 2023<br>
-<sub>Software development and design; testing, debugging, and project documentation.</sub>
+**Kodfu** · Software Development Intern · Jul – Aug 2023 · Ankara<br>
+<sub>Developed software solutions that improved code quality and working efficiency; helped keep coding standards through code reviews and delivered projects on time with the team.</sub>
+
+**Nomatto** · Software Development Intern · Jul – Aug 2023<br>
+<sub>Developed software features to project requirements, tested and debugged them, and wrote clear technical documentation.</sub>
+
+**Başkent University** · B.Sc. Computer Engineering · Sep 2019 – Jan 2027 · Ankara
 
 ## § 04 — Areas of interest
 
 | | |
 |---|---|
-| **Edge AI & Embedded Systems**<br><sub>CNN optimization, C/C++, embedded software development</sub> | **Constraint Programming & Optimization**<br><sub>CP-SAT, Google OR-Tools, scheduling systems</sub> |
-| **Computer Vision**<br><sub>OpenCV, MediaPipe, augmented reality</sub> | **Backend Development**<br><sub>FastAPI, Spring Boot, PostgreSQL</sub> |
+| **Web Development**<br><sub>Business websites, booking and payment flows, admin panels — TypeScript, Supabase, PostgreSQL, PWA</sub> | **Edge AI & Embedded Systems**<br><sub>CNN optimization, C/C++, embedded software development</sub> |
+| **Constraint Programming & Optimization**<br><sub>CP-SAT, Google OR-Tools, scheduling systems</sub> | **Computer Vision**<br><sub>OpenCV, MediaPipe, augmented reality</sub> |
 
 ## § 05 — GitHub
 
@@ -92,6 +106,6 @@ edge AI optimization, embedded software and systems programming, primarily in **
 
 [**kncn23.github.io**](https://kncn23.github.io) · [**LinkedIn**](https://www.linkedin.com/in/ata-kaan-can-olcay-0154a2208/) · [**kaancanolcay@gmail.com**](mailto:kaancanolcay@gmail.com)
 
-<sub>AKO-2026 · REV 2026.10 · Ankara, Türkiye — portfolio is bilingual (EN / TR)</sub>
+<sub>AKO-2026 · REV 2026.12 · Ankara, Türkiye — portfolio is bilingual (EN / TR)</sub>
 
 </div>
