@@ -24,6 +24,9 @@ edge AI optimization, embedded software and systems programming, primarily in **
 **[mini-db](https://github.com/KNCn23/mini-db)** · [live ↗](https://kncn23.github.io/mini-db/)<br>
 <sub>A SQL database from scratch in C — disk-backed B+tree, transactions and a write-ahead log with crash recovery. Tested against SQLite and on a simulated disk that loses power. The live demo runs it in your browser and draws the tree</sub>
 
+**[f1-race-simulator](https://github.com/KNCn23/f1-race-simulator)** · [live ↗](https://kncn23.github.io/f1-race-simulator/)<br>
+<sub>What if they had pitted two laps earlier? Replays the real 2024 Bahrain Grand Prix with one driver's stops changed, traffic included. TypeScript, zero dependencies. In the live demo you drag a pit stop and see the odds change</sub>
+
 | | |
 |---|---|
 | **[neo-swarm](https://github.com/KNCn23/neo-swarm)** · [live ↗](https://kncn23.github.io/neo-swarm/)<br><sub>The near-Earth asteroid swarm — 6,800+ real orbits from NASA/JPL SBDB, close-approach watch mode, discovery timeline, 41k real stars. Zero dependencies</sub> | **[movie-recommendation](https://github.com/KNCn23/movie-recommendation)** · [live ↗](https://kncn23.github.io/movie-recommendation/)<br><sub>CineMatch — content-based recommender over 9,500+ films (TF-IDF + cosine similarity), instant search, posters, genre browsing, EN/TR. Zero dependencies, fully static</sub> |
