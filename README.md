@@ -24,6 +24,9 @@ edge AI optimization, embedded software and systems programming, primarily in **
 **[mini-db](https://github.com/KNCn23/mini-db)** · [live ↗](https://kncn23.github.io/mini-db/)<br>
 <sub>A SQL database from scratch in C — disk-backed B+tree, transactions and a write-ahead log with crash recovery. Tested against SQLite and on a simulated disk that loses power. The live demo runs it in your browser and draws the tree</sub>
 
+**[riscv-emu](https://github.com/KNCn23/riscv-emu)** · [live ↗](https://kncn23.github.io/riscv-emu/)<br>
+<sub>A RISC-V computer from scratch in C, and the small preemptive kernel that boots on it. Checked with the official riscv-tests. In the live demo you start tasks, crash one and watch the kernel share the CPU</sub>
+
 **[f1-race-simulator](https://github.com/KNCn23/f1-race-simulator)** · [live ↗](https://kncn23.github.io/f1-race-simulator/)<br>
 <sub>What if they had pitted two laps earlier? Replays the real 2024 Bahrain Grand Prix with one driver's stops changed, traffic included. TypeScript, zero dependencies. In the live demo you drag a pit stop and see the odds change</sub>
 
