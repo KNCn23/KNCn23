@@ -10,10 +10,10 @@
 **Final-year Computer Engineering student @ Başkent University ('27)** — focused on **systems architecture**: I build
 operating systems, databases and distributed systems from their parts up, mostly in **C, C++ and Go**. Also a **freelance web developer**.
 
-[![Portfolio](https://img.shields.io/badge/portfolio-kncn23.github.io-c24c1b?style=flat-square&labelColor=14161a)](https://kncn23.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ata--kaan--can--olcay-6b6459?style=flat-square&labelColor=14161a)](https://www.linkedin.com/in/ata-kaan-can-olcay-0154a2208/)
-[![Email](https://img.shields.io/badge/email-kaancanolcay%40gmail.com-6b6459?style=flat-square&labelColor=14161a)](mailto:kaancanolcay@gmail.com)
-![Profile views](https://hits.sh/github.com/KNCn23.svg?style=flat-square&label=profile%20views&color=6b6459&labelColor=14161a)
+[![Portfolio](https://img.shields.io/badge/portfolio-kncn23.github.io-1b4d35?style=flat-square&labelColor=0b0f0d)](https://kncn23.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ata--kaan--can--olcay-56635b?style=flat-square&labelColor=0b0f0d)](https://www.linkedin.com/in/ata-kaan-can-olcay-0154a2208/)
+[![Email](https://img.shields.io/badge/email-kaancanolcay%40gmail.com-56635b?style=flat-square&labelColor=0b0f0d)](mailto:kaancanolcay@gmail.com)
+![Profile views](https://hits.sh/github.com/KNCn23.svg?style=flat-square&label=profile%20views&color=56635b&labelColor=0b0f0d)
 
 </div>
 
@@ -46,15 +46,15 @@ operating systems, databases and distributed systems from their parts up, mostly
 
 <div align="center">
 
-![C](https://img.shields.io/badge/C-14161a?style=flat-square&logo=c&logoColor=c24c1b)
-![C++](https://img.shields.io/badge/C%2B%2B-14161a?style=flat-square&logo=cplusplus&logoColor=c24c1b)
-![Go](https://img.shields.io/badge/Go-14161a?style=flat-square&logo=go&logoColor=c24c1b)
-![Python](https://img.shields.io/badge/Python-14161a?style=flat-square&logo=python&logoColor=c24c1b)
-![Java](https://img.shields.io/badge/Java-14161a?style=flat-square&logo=openjdk&logoColor=c24c1b)
-![Spring](https://img.shields.io/badge/Spring-14161a?style=flat-square&logo=spring&logoColor=c24c1b)
-![OpenCV](https://img.shields.io/badge/OpenCV-14161a?style=flat-square&logo=opencv&logoColor=c24c1b)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14161a?style=flat-square&logo=postgresql&logoColor=c24c1b)
-![Git](https://img.shields.io/badge/Git-14161a?style=flat-square&logo=git&logoColor=c24c1b)
+![C](https://img.shields.io/badge/C-0b0f0d?style=flat-square&logo=c&logoColor=5fbf90)
+![C++](https://img.shields.io/badge/C%2B%2B-0b0f0d?style=flat-square&logo=cplusplus&logoColor=5fbf90)
+![Go](https://img.shields.io/badge/Go-0b0f0d?style=flat-square&logo=go&logoColor=5fbf90)
+![Python](https://img.shields.io/badge/Python-0b0f0d?style=flat-square&logo=python&logoColor=5fbf90)
+![Java](https://img.shields.io/badge/Java-0b0f0d?style=flat-square&logo=openjdk&logoColor=5fbf90)
+![Spring](https://img.shields.io/badge/Spring-0b0f0d?style=flat-square&logo=spring&logoColor=5fbf90)
+![OpenCV](https://img.shields.io/badge/OpenCV-0b0f0d?style=flat-square&logo=opencv&logoColor=5fbf90)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0b0f0d?style=flat-square&logo=postgresql&logoColor=5fbf90)
+![Git](https://img.shields.io/badge/Git-0b0f0d?style=flat-square&logo=git&logoColor=5fbf90)
 
 </div>
 
@@ -87,12 +87,12 @@ operating systems, databases and distributed systems from their parts up, mostly
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=KNCn23&show_icons=true&bg_color=14161a&title_color=e2763f&icon_color=e2763f&text_color=c9c3b8&border_color=33373e&rank_icon=github">
-  <img src="https://github-readme-stats.vercel.app/api?username=KNCn23&show_icons=true&bg_color=f6f3ec&title_color=c24c1b&icon_color=c24c1b&text_color=3a3d44&border_color=d8d2c6&rank_icon=github" alt="GitHub stats" height="165">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=KNCn23&show_icons=true&bg_color=0b0f0d&title_color=5fbf90&icon_color=5fbf90&text_color=c3cec6&border_color=26382e&rank_icon=github">
+  <img src="https://github-readme-stats.vercel.app/api?username=KNCn23&show_icons=true&bg_color=f2f5ee&title_color=1b4d35&icon_color=2f8f66&text_color=3a463f&border_color=cfd8d0&rank_icon=github" alt="GitHub stats" height="165">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=KNCn23&layout=compact&bg_color=14161a&title_color=e2763f&text_color=c9c3b8&border_color=33373e&langs_count=8">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KNCn23&layout=compact&bg_color=f6f3ec&title_color=c24c1b&text_color=3a3d44&border_color=d8d2c6&langs_count=8" alt="Top languages" height="165">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=KNCn23&layout=compact&bg_color=0b0f0d&title_color=5fbf90&text_color=c3cec6&border_color=26382e&langs_count=8">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KNCn23&layout=compact&bg_color=f2f5ee&title_color=1b4d35&text_color=3a463f&border_color=cfd8d0&langs_count=8" alt="Top languages" height="165">
 </picture>
 
 <img src="https://raw.githubusercontent.com/KNCn23/KNCn23/output/github-snake.svg" alt="Contribution snake" width="100%">
