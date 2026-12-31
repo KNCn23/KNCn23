@@ -70,10 +70,10 @@ operating systems, databases and distributed systems from their parts up, mostly
 <sub>Developed CFAR (constant false alarm rate) radar applications: a system that takes raw radar data from MATLAB and finds the anomalies in it, written in C++.</sub>
 
 **Kodfu** · Intern · Jul – Aug 2023 · Ankara<br>
-<sub>Software development with a focus on code quality, optimization, and team collaboration. Participated in code reviews and project delivery.</sub>
+<sub>Built a movie recommendation system in Python on the public Netflix titles dataset, using content similarity. Took part in code reviews. I later rebuilt the project as [CineMatch](https://kncn23.github.io/movie-recommendation/), which runs live in the browser.</sub>
 
 **Nomatto** · Intern · Jul – Aug 2023<br>
-<sub>Software development and design; testing, debugging, and project documentation.</sub>
+<sub>Developed websites: design, implementation, testing, debugging and documentation.</sub>
 
 ## § 04 — Areas of interest
 
