@@ -19,10 +19,10 @@ jobs:
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
-          # themed to kncn23.github.io — warm neutral dots ramping to the signal
-          # orange; mid-tone empty dots so it reads on light and dark GitHub alike
+          # themed to kncn23.github.io — neutral dots ramping to phthalo
+          # green; mid-tone empty dots so it reads on light and dark GitHub alike
           outputs: |
-            dist/github-snake.svg?color_snake=#c24c1b&color_dots=#a9a295,#e0b9a2,#d98d64,#cf6b35,#c24c1b
+            dist/github-snake.svg?color_snake=#1b4d35&color_dots=#a3ada7,#a9dcc3,#5fbf90,#2f8f66,#1b4d35
 
       - name: push github-snake.svg to the output branch
         uses: crazy-max/ghaction-github-pages@v4
