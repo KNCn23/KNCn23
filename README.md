@@ -86,15 +86,6 @@ operating systems, databases and distributed systems from their parts up, mostly
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=KNCn23&show_icons=true&bg_color=0b0f0d&title_color=5fbf90&icon_color=5fbf90&text_color=c3cec6&border_color=26382e&rank_icon=github">
-  <img src="https://github-readme-stats.vercel.app/api?username=KNCn23&show_icons=true&bg_color=f2f5ee&title_color=1b4d35&icon_color=2f8f66&text_color=3a463f&border_color=cfd8d0&rank_icon=github" alt="GitHub stats" height="165">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=KNCn23&layout=compact&bg_color=0b0f0d&title_color=5fbf90&text_color=c3cec6&border_color=26382e&langs_count=8">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KNCn23&layout=compact&bg_color=f2f5ee&title_color=1b4d35&text_color=3a463f&border_color=cfd8d0&langs_count=8" alt="Top languages" height="165">
-</picture>
-
 <img src="https://raw.githubusercontent.com/KNCn23/KNCn23/output/github-snake.svg" alt="Contribution snake" width="100%">
 
 </div>
